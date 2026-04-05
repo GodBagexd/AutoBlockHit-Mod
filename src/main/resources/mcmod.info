@@ -1,0 +1,15 @@
+[
+  {
+    "modid": "autoblockhit",
+    "name": "AutoBlockHit",
+    "description": "1.7-style blockhit animation for swords. Right-click or hold both mouse buttons to trigger the blocking swing animation.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "authorList": ["Universe"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
